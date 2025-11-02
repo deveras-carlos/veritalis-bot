@@ -1,0 +1,81 @@
+[
+    {
+      "name": "Chama do Atelier",
+      "color": "D97706",
+      "mentionable": false,
+      "hoist": false,
+      "position_hint": 1,
+      "permissions": [
+        "administrator"
+      ]
+    },
+    {
+      "name": "Guardião do Silêncio",
+      "color": "64748B",
+      "mentionable": false,
+      "hoist": false,
+      "position_hint": 2,
+      "permissions": [
+        "manage_messages",
+        "kick_members",
+        "mute_members",
+        "deafen_members",
+        "move_members",
+        "manage_threads",
+        "ban_members"
+      ]
+    },
+    {
+      "name": "Luz do Fio",
+      "color": "E5E7EB",
+      "mentionable": true,
+      "hoist": false,
+      "position_hint": 3,
+      "permissions": []
+    },
+    {
+      "name": "Tecelão",
+      "color": "A78BFA",
+      "mentionable": true,
+      "hoist": false,
+      "position_hint": 4,
+      "permissions": [
+        "create_public_threads",
+        "create_private_threads",
+        "send_messages_in_threads",
+        "attach_files",
+        "embed_links"
+      ]
+    },
+    {
+      "name": "Habitante do Café",
+      "color": "B45309",
+      "mentionable": true,
+      "hoist": false,
+      "position_hint": 5,
+      "permissions": [
+        "connect",
+        "speak",
+        "use_voice_activation",
+        "send_messages",
+        "add_reactions"
+      ]
+    },
+    {
+      "name": "Fio Inspirado",
+      "color": "10B981",
+      "mentionable": true,
+      "hoist": false,
+      "position_hint": 6,
+      "permissions": []
+    },
+    {
+      "name": "Visitante",
+      "color": "9CA3AF",
+      "mentionable": false,
+      "hoist": false,
+      "position_hint": 7,
+      "permissions": []
+    }
+  ]
+  
